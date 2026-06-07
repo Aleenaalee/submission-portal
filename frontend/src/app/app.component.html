@@ -1,0 +1,39 @@
+<header class="app-header">
+  <div class="header-inner">
+    <a routerLink="/" class="brand">
+      <div class="brand-logo-box">
+        <svg viewBox="0 0 100 100" fill="currentColor" width="28" height="28" style="vertical-align: middle;">
+          <path d="M 20 20 L 60 20 C 75 20 85 28 85 40 C 85 52 75 60 60 60 L 40 60 L 40 40 L 60 40 C 65 40 70 36 70 30 C 70 24 65 20 60 20 L 40 20 L 40 70 L 20 70 L 20 20 Z" />
+          <rect x="20" y="80" width="15" height="10" />
+          <path d="M 45 60 L 70 60 L 95 95 L 70 95 Z" />
+        </svg>
+      </div>
+      <span>
+        <strong>Reliant Credits</strong>
+        <small>Employee Suggestion Portal</small>
+      </span>
+    </a>
+    <nav>
+      <a routerLink="/submit" routerLinkActive="active">Submit Idea</a>
+      <a routerLink="/track" routerLinkActive="active">Track Status</a>
+      <a routerLink="/admin" routerLinkActive="active">Admin</a>
+      @if (auth.isLoggedIn()) {
+        <a (click)="logout()" style="cursor:pointer">Logout</a>
+      }
+    </nav>
+  </div>
+</header>
+
+<main>
+  <router-outlet></router-outlet>
+</main>
+
+<footer class="app-footer">
+  <div class="footer-brand">
+    <strong>Reliant CREDITS (INDIA) LTD.</strong>
+    <small>Money talks ; we listen with interest</small>
+  </div>
+  <div class="footer-copyright">
+    Employee Suggestion Portal &copy; {{ year }}
+  </div>
+</footer>

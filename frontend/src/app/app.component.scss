@@ -1,0 +1,127 @@
+.app-header {
+  background: linear-gradient(90deg, var(--primary-dark) 0%, var(--primary-mid) 60%, #e53935 100%);
+  color: #fff;
+  box-shadow: 0 3px 12px rgba(183,28,28,0.35);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(8px);
+}
+
+.header-inner {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #fff;
+  text-decoration: none;
+}
+.brand-logo-box {
+  width: 42px;
+  height: 42px;
+  border-radius: 10px;
+  background: rgba(255,255,255,0.18);
+  border: 1.5px solid rgba(255,255,255,0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  backdrop-filter: blur(4px);
+  flex-shrink: 0;
+}
+.brand strong {
+  display: block;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.2px;
+}
+.brand small {
+  display: block;
+  font-size: 11px;
+  opacity: .8;
+  font-weight: 500;
+  letter-spacing: 0.03em;
+}
+
+nav { display: flex; gap: 4px; align-items: center; }
+nav a {
+  color: rgba(255,255,255,0.88);
+  padding: 8px 15px;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+  transition: all 0.18s ease;
+  border: 1px solid transparent;
+}
+nav a:hover {
+  background: rgba(255,255,255,0.16);
+  color: #fff;
+  border-color: rgba(255,255,255,0.2);
+}
+nav a.active {
+  background: rgba(255,255,255,0.22);
+  color: #fff;
+  border-color: rgba(255,255,255,0.3);
+}
+
+/* Logout pill */
+nav a[style*="cursor:pointer"] {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.25);
+  color: #fff;
+}
+nav a[style*="cursor:pointer"]:hover {
+  background: rgba(255,255,255,0.22);
+}
+
+:host {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+main {
+  flex: 1;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 32px 20px;
+  color: var(--muted);
+  font-size: 13px;
+  border-top: 1px solid var(--border);
+  background: #fff;
+  margin-top: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+}
+.app-footer .footer-brand {
+  line-height: 1.4;
+}
+.app-footer .footer-brand strong { 
+  color: var(--text); 
+  font-size: 15px; 
+  letter-spacing: -0.2px; 
+}
+.app-footer .footer-brand small { 
+  display: block; 
+  font-size: 12px;
+  font-style: italic; 
+  opacity: 0.8; 
+  margin-top: 2px;
+  color: var(--primary);
+}

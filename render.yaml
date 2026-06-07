@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: nbfc-suggestion-portal
+    runtime: node
+    region: oregon
+    plan: free
+    rootDir: .
+    buildCommand: cd frontend && npm ci && npm run build && cd ../backend && npm ci
+    startCommand: cd backend && node server.js
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_VERSION
+        value: 22.14.0
+      - key: ADMIN_PASSWORD
+        generateValue: true
+      # For TRUE data persistence, upgrade to a paid plan, add a Disk
+      # mounted at /data, then set:
+      #   DB_PATH=/data/suggestions.db
+      #   UPLOAD_DIR=/data/uploads
