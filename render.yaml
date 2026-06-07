@@ -12,7 +12,7 @@ services:
       - key: NODE_VERSION
         value: 22.14.0
       - key: ADMIN_PASSWORD
-        generateValue: true
+        value: "admin123"
       # For TRUE data persistence, upgrade to a paid plan, add a Disk
       # mounted at /data, then set:
       #   DB_PATH=/data/suggestions.db
